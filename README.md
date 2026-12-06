@@ -116,6 +116,8 @@ See:
 - [PFKP sashimi plot](results/sashimi_selected/1_PFKP_chr10_3119892_3120044_+@chr10_3125097_3125249_+@chr10_3129819_3129941_+.pdf)
 - [RBM3 sashimi plot](results/sashimi_selected/2_RBM3_chrX_48575561_48575667_+@chrX_48575815_48576083_+@chrX_48576314_48576419_+.pdf)
 - [MARK3 sashimi plot](results/sashimi_selected/3_MARK3_chr14_103480387_103480490_+@chr14_103489053_103491107_+@chr14_103491777_103492034_+.pdf)
+- [AMPH sashimi plot](results/sashimi_selected/4_AMPH_chr7_38429842_38429865_-@chr7_38429056_38429577_-@chr7_38426954_38426986_-.pdf)
+- [PBRM1 sashimi plot](results/sashimi_selected/5_PBRM1_chr3_52685749_52685850_-@chr3_52682092_52682233_-@chr3_52679574_52679726_-.pdf)
 - [High-confidence skipped-exon events](results/rmats_summary/SE_high_confidence_lowFDR_lowP_highCount.tsv)
 - [Selected SE events summary](results/sashimi_selected/selected_SE_events_summary.tsv)
 
